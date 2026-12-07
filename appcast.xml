@@ -2,6 +2,19 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel>
     <item>
+      <title>2.0.10</title>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.6.1</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 07 Dec 2026 10:22:23 +0000</pubDate>
+      <enclosure
+        url="https://github.com/Kitetasks/kitetasks-mac/releases/download/v2.0.10/KiteTasks.dmg"
+        length="28033365"
+        type="application/octet-stream"
+        sparkle:edSignature="/RJ6k5JK413BHQG5RawZaXhUUU0ALp/U+cU4eHbCGjv4Fj6PmXXchcDmrgCr9JQiA2ATeFIjeuWofZZ/5/zYAw=="
+      />
+    </item>
+    <item>
       <title>2.0.9</title>
       <sparkle:version>56</sparkle:version>
       <sparkle:shortVersionString>2.0.9</sparkle:shortVersionString>
